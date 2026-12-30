@@ -15,61 +15,64 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <!--<img src="https://gitlang.mrmarble.dev/crakernano?format=svg">-->
-  <p align = "left">
-    <img src="https://github-readme-stats.vercel.app/api?username=crakernano&show_icons=true&theme=highcontrast&line_height=27"> 
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=crakernano&layout=donut-vertical&hide=SCSS,css,HTML&size_weight=0.5&count_weight=0.5&langs_count=10&theme=highcontrast&line_height=27">
-  </p>
+<!-- Imagen de  1200x300 px -->
+![Cabecera](banner.png)
 
-<p align = "center">
-<img src="https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=yellow"/>
-<img src="https://img.shields.io/badge/php%20-%2314354C.svg?&style=for-the-badge&logo=php&logoColor=777BB4"/>
-<img src="https://img.shields.io/badge/-Javascript%20-%2314354C.svg?style=for-the-badge&logo=javascript&logoColor=yellow"/>
-<img src="https://img.shields.io/badge/java%20-%2314354C.svg?&style=for-the-badge&logo=java&logoColor=red"/>
-<img src="https://img.shields.io/badge/docker%20-%2314354C.svg?&style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/jenkis%20-%2314354C.svg?&style=for-the-badge&logo=jenkins&logoColor=black"/>
-<img src="https://img.shields.io/badge/kubernetes%20-%2314354C.svg?&style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/dart%20-%2314354C.svg?&style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/flutter%20-%2314354C.svg?&style=for-the-badge&logo=flutter&logoColor=white"/>  
-<img src="https://img.shields.io/badge/react%20-%2314354C.svg?&style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/go%20-%2314354C.svg?&style=for-the-badge&logo=go&logoColor=white"/>
-</p>
+Desde muy pequeño siempre he sentido fascinación por la tecología y por el desarrollo de la misma. 
 
-## 🔭 I’m currently working on
+Empecé muy pronto a aprender a programar y mi interés por estos temas me ha llevado a mantenerme en un estado de aprendizaje continuo, investigando nuevas tecnologías, manteniendome al día de las últimas tendencias y en un proceso de mejora que nunca termina. 
 
-|  | Project | Progress |
-| -- | -- | -- |
-| 🤖 | [Room2Learn](https://nami-tech.es/?productos=room2learn-una-forma-diferente-de-aprender-y-divertirte) | 	◼◼◼◼◼◼◼◼◼▭ 90% |
-| 🤖 | [Dreambook]() | 	◼◼◼◼◼◼◼◼◼▭ 90% |
-| 🚧 | [SinceWhen](https://nami-tech.es/?productos=sincewhere-aplicaciones-alimentos-dinero) | ◼◼◼◼◼◼◼▭▭▭ 70% |
-| 🌱 | [Invernadero 2.0](https://trastejant.github.io/projects/invernadero_2_0/) | 	◼◼◼◼◼◼◼◼◼▭ 90% |
-| 🚧 | [Smart Pot]() |	◼◼◼▭▭▭▭▭▭▭ 30%|
+Me considero afortunado de haber podido hacer de mi pasión mi profesión y a continuación resumo mis principales campos de experiencia.
 
-## 🔭 Other
+![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=crakernano&theme=shadow) ![crakernano's GitHub Stats](https://readme-stats-github.pages.dev/api?username=crakernano&theme=shadow)
 
-|  | Project | Progress |
-| -- | -- | -- |
-| 🤖 | [twitter_mood_analytic](https://github.com/crakernano/twitter_mood_analytic/tree/front#readme) |  	◼◼◼◼◼◼◼◼◼◼ 100%  |
-| 🤖 |[Precio Luz Bot](https://github.com/crakernano/precio-luz-bot)|  	◼◼◼◼◼◼◼◼◼◼ 100%  |
-| 🤖 |[notion-bot](https://github.com/crakernano/notion-bot) | ◼◼◼◼◼◼◼▭▭▭ 70% |
-| 🤖 |[keymera](https://github.com/crakernano/keymera)|◼◼◼◼◼▭▭▭▭▭▭ 45%|
-| 🤖 |[speed-recorder](https://github.com/crakernano/speed-recorder)|  	◼◼◼◼◼◼◼◼◼◼ 100%  |
-| 🚧 | [Funny & Cheep]() | ◼◼◼◼◼◼▭▭▭▭▭ 55% |
-| 🚧 | [GluApp](https://nami-tech.es/?productos=gluapp) | ◼◼◼▭▭▭▭▭▭▭ 30% |
 
-## 👯 My Organizations
 
-<a href="https://github.com/NaMiTech"><img src="https://avatars.githubusercontent.com/u/46827481?s=64&v=4"></a>
-<a href="https://github.com/Trastejant"><img src="https://avatars.githubusercontent.com/u/46757571?s=64&v=4"></a>
-<a href="https://github.com/La-Codeteca"><img src="https://avatars.githubusercontent.com/u/91850306?s=64&v=4"></a>
+## 💻 Tech Stack
 
-## 🌱 I’m currently learning 
+### Lenguajes y frameworks
+
+[![My Skills](https://skillicons.dev/icons?i=python,html,css,js,php,dart,flutter,react,fastapi,wordpress)](https://skillicons.dev)
+
+### Bases de datos y caché
+
+[![My Skills](https://skillicons.dev/icons?i=postgresql,mysql,sqlite,redis,mongodb)](https://skillicons.dev)
+
+### DevOps, CI/CD e infraestructura
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,docker,jenkins,kubernetes,ansible,terraform,githubactions)](https://skillicons.dev)
+
+### Cloud, sistemas y observabilidad
+
+[![My Skills](https://skillicons.dev/icons?i=firebase,kubernetes,linux,prometheus,azure)](https://skillicons.dev)
+
+### Otros
+[![My Skills](https://skillicons.dev/icons?i=raspberrypi)](https://skillicons.dev)
+
+
+### Herramientas favoritas de trabajo
+
+[![My Skills](https://skillicons.dev/icons?i=vim,visualstudio)](https://skillicons.dev)
+
+
+## 👯 Algunos de mis sitios
+
+![GitHub Org's stars](https://img.shields.io/github/stars/NaMiTech?style=for-the-badge&label=NaMiTech&link=https%3A%2F%2Fgithub.com%2FNaMiTech)
+![GitHub Org's stars](https://img.shields.io/github/stars/Trastejant?style=for-the-badge&label=Trastejant&labelColor=%23722F37&color=%23800000&link=https%3A%2F%2Fgithub.com%2FNaMiTech)
+![GitHub Org's stars](https://img.shields.io/github/stars/La-Codeteca?style=for-the-badge&label=La%20Codeteca&labelColor=%2306402B&color=%232D572C&link=https%3A%2F%2Fgithub.com%2FNaMiTech)
+
+<a href="https://github.com/NaMiTech" style="color:yellow">Visitar NaMiTech</a> · <a href="https://github.com/Trastejant" style="color:red">Conoce Trastejant</a> · <a href="https://github.com/La-Codeteca" style="color:green">Descubre La codeteca</a>
+
+## 🔭 Actualmente trabajo en
+
+- Automatización e Hiperautomatización
+- Temporal.io
+
+## 🌱 Estoy aprendiendo
 
 - IA, Maching Lerning and Bigdata
 - Go (golang-go)
 
-## 💬 Ask me about 
-
-- Arduino & ESP8266 or ESP32
-- Raspberry Pi
-- Devops
-- Android APP develop
+<!--
+![habits Stats](https://readme-stats-github.pages.dev/api/repo?username=crakernano&repo=habits&theme=shadow) ![habits Stats](https://readme-stats-github.pages.dev/api/repo?username=crakernano&repo=habits&theme=shadow)
+-->
